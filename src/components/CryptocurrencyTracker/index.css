@@ -1,0 +1,12 @@
+/* Write your CSS here */
+.div1 {
+  width: 100vw;
+  height: 100%;
+  background-color: #000000;
+  margin: 0px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 49px;
+}
